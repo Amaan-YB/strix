@@ -1,0 +1,6 @@
+{
+  "name": "Grandmaster AI — Personalized Chess Coach",
+  "description": "Personalized AI chess coaching with deep game analysis, dynamic theme presets, and customizable interactive chessboard styling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
